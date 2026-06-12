@@ -24,7 +24,7 @@ AI Scientist 是一个利用大语言模型自动生成科学假设的研究系�
 ## 技术栈
 
 - **后端**: Python 3.10+, FastAPI, Pydantic
-- **AI 模型**: MiMo-7B-RL (小米开放平台)
+- **AI 模型**: mimo-v2.5-pro (小米开放平台)
 - **数据源**: ArXiv API, GitHub API
 - **可视化**: Mermaid, Plotly
 
@@ -60,7 +60,7 @@ python -m ai_scientist cli "transformer attention mechanism"
 **API 服务器模式：**
 
 ```bash
-python -m ai_scientist.server
+python -m ai_scientist server
 ```
 
 访问 http://localhost:8000/docs 查看 API 文档
